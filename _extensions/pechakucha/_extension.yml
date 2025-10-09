@@ -1,0 +1,9 @@
+title: revealjs pechakucha
+author: Emil Hvitfeldt
+version: 1.0.0
+contributes:
+  format:
+    revealjs:
+      auto-slide: 20000
+      menu: false
+      include-after-body: pechakucha.html
